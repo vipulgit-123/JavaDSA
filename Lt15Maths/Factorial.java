@@ -1,0 +1,22 @@
+package Lt15Maths;
+
+import java.util.Scanner;
+
+//print the factorial of n
+public class Factorial {
+
+    static int factorial(int num){
+            int fact  =1;
+
+        for (int i = 1; i <= num ; i++) {
+            fact = fact*i;
+        }
+        return fact;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        System.out.println("factorial of "+num+" is : "+factorial(num));
+    }
+}
